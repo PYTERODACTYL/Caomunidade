@@ -1,0 +1,67 @@
+# ─── Dependências ───────────────────────────────────────────
+node_modules/
+
+# ─── Expo / Metro ───────────────────────────────────────────
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.metro-health-check*
+
+# Pastas nativas geradas por `expo prebuild` / `expo run:*`
+/ios
+/android
+.kotlin/
+
+# ─── Artefatos de build (EAS / local) ───────────────────────
+*.apk
+*.aab
+*.ipa
+*.app
+*.dSYM.zip
+
+# ─── Variáveis de ambiente (app e Cloud Functions) ──────────
+# Bloqueia .env, .env.local, functions/.env.<id-do-projeto> etc.
+.env
+.env.*
+!.env.example
+
+# ─── Credenciais, assinatura e contas de serviço ────────────
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+credentials.json
+google-services.json
+GoogleService-Info.plist
+service-account*.json
+*-firebase-adminsdk-*.json
+
+# ─── Firebase ───────────────────────────────────────────────
+# Projeto ativo é local de cada dev (use `firebase use --add`)
+.firebaserc
+.firebase/
+*-debug.log
+*-debug.*.log
+functions/lib/
+functions/*.local
+
+# ─── TypeScript ─────────────────────────────────────────────
+*.tsbuildinfo
+
+# ─── Logs ───────────────────────────────────────────────────
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+
+# ─── Sistema operacional / editores ─────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.orig.*
